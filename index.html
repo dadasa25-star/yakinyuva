@@ -4,15 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>YakınYuva - Gizlilik ve Güvenlik</title>
-    <!-- BÖLÜM 1: SAYFA TASARIMI VE RENK TEMASI (CSS) -->
+    <!-- BÖLÜM 1: TARAYICI SEKME İKONU VE SAYFA TASARIMI -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://w3.org viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
     <style>
         body { font-family: system-ui, sans-serif; background: #f0f7f4; color: #1f2937; margin: 0; padding: 20px; }
         .kart { max-width: 800px; margin: 0 auto; background: #ffffff; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); overflow: hidden; }
         .ust-alan { background: linear-gradient(135deg, #0d9488, #0f766e); color: #ffffff; padding: 32px 24px; text-align: center; }
         .icerik { padding: 28px 24px; line-height: 1.7; }
-        h2 { color: #0f766e; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; margin-top: 24px; font-size: 1.2rem; }
-        .bilgi-kutusu { background: #f8fafc; border-left: 4px solid #0d9488; padding: 12px 16px; border-radius: 6px; margin: 16px 0; }
-        .alt-bilgi { text-align: center; padding: 18px; background: #f8fafc; font-size: 0.9rem; color: #64748b; }
+        h2 { color: #0f766e; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; margin-top: 24px; font-size: 1.15rem; }
+        .bilgi-kutusu { background: #f8fafc; border-left: 4px solid #0d9488; padding: 12px 16px; border-radius: 6px; margin: 16px 0; font-size: 0.95rem; }
+        .alt-bilgi { text-align: center; padding: 18px; background: #f8fafc; font-size: 0.9rem; color: #64748b; border-top: 1px solid #e2e8f0; }
+        a { color: #0d9488; font-weight: 600; text-decoration: none; }
     </style>
 </head>
 <body>
@@ -23,30 +25,33 @@
             <p>Gizlilik İlkeleri ve Kullanıcı Aydınlatma Sayfası</p>
         </div>
 
-        <!-- BÖLÜM 3: YASAL MADDELER VE VERİ GÜVENLİĞİ -->
+        <!-- BÖLÜM 3: GOOGLE PLAY UYUMLU TÜM MADDELER -->
         <div class="icerik">
             <div class="bilgi-kutusu">
-                <strong>Yürürlük Tarihi:</strong> 17 Aralık 2026 | <strong>Paket:</strong> com.yakinyuva.ailetakip
+                <strong>Yürürlük Tarihi:</strong> 17 Aralık 2026 &nbsp;|&nbsp; <strong>Paket Kimliği:</strong> com.yakinyuva.ailetakip
             </div>
 
-            <h2>1. Konum ve Cihaz Bilgileri</h2>
-            <p>Aile bireyleri ve bakıma ihtiyaç duyan yakınların güvenliğini sağlamak amacıyla, uygulama kapalıyken dahi arka planda anlık konum, güvenli alan ihlalleri ve cihaz pil durumu işlenir.</p>
+            <h2>1. Konum ve Cihaz Bilgileri (Arka Plan Kullanımı)</h2>
+            <p>Aile bireyleri, çocuklar ve özel bakıma ihtiyaç duyan (Alzheimer vb.) yakınların güvenliğini sağlamak amacıyla; uygulama kapalıyken veya arka planda çalışırken dahi anlık konum, güvenli alan (Geofence) ihlalleri ve cihaz pil durumu işlenir. Sesli uyarı ve acil durum (SOS) özellikleri yalnızca kullanıcı veya bakıcı tetiklediğinde çalışır; izinsiz ortam dinlemesi yapılmaz.</p>
 
-            <h2>2. Gizlilik ve Veri Paylaşımı</h2>
-            <p>Toplanan konum kayıtları yalnızca onay verdiğiniz aile üyesi veya bakıcı cihazıyla paylaşılır. Verileriniz hiçbir koşulda üçüncü taraflara satılmaz ve şifreli bulut sunucularında korunur.</p>
+            <h2>2. Çocukların ve Özel Bakıma Muhtaç Bireylerin Gizliliği</h2>
+            <p>Çocuklara veya özel bakıma ihtiyaç duyan bireylere ait cihazların kurulumu ve konum paylaşımı yalnızca ebeveyn veya yasal vasi onayı ile yapılabilir. Takip edilen kişi ekranında hiçbir reklam gösterilmez ve üçüncü taraflarla veri paylaşılmaz.</p>
 
-            <h2>3. Reklamlar ve Abonelik Paketleri</h2>
-            <p>Ücretsiz sürümde yalnızca bakıcı ekranında Google reklamları gösterilir; takip edilen kişi ekranında reklam bulunmaz. Abonelik planları zorunlu reklamları kaldırır ve gelişmiş koruma araçlarını açar.</p>
+            <h2>3. Gizlilik ve Veri Paylaşımı</h2>
+            <p>Toplanan konum kayıtları yalnızca onay verdiğiniz aile üyesi veya bakıcı cihazıyla paylaşılır. Verileriniz hiçbir koşulda üçüncü taraflara satılmaz ve şifreli Google Firebase sunucularında korunur.</p>
 
-            <h2>4. Hesap ve Kayıt Silme</h2>
-            <p>Kullanıcılar diledikleri an uygulama ayarlarından hesaplarını ve geçmiş rota verilerini tek tuşla kalıcı olarak silebilirler.</p>
+            <h2>4. Reklamlar, Uygulama Tanıtımları ve Abonelik Paketleri</h2>
+            <p>Ücretsiz sürümde yalnızca bakıcı ekranında Google AdMob reklamları gösterilir. Uygulama arayüzünün alt bölümünde geliştiriciye ait diğer uygulamaların tanıtım şeridi yer alabilir. Premium ve Süper VIP abonelik planları zorunlu üçüncü taraf reklamlarını kaldırır ve gelişmiş koruma araçlarını açar.</p>
 
-            <h2>5. İletişim</h2>
-            <p>Sorularınız ve veri talepleriniz için: <a href="mailto:dadasa25@mail.com">dadasa25@mail.com</a></p>
+            <h2>5. Veri Saklama ve Hesap Silme Hakkı</h2>
+            <p>Geçmiş rota kayıtları seçilen abonelik planına göre (24 saat, 7 gün veya 30 gün) saklanır ve süre sonunda otomatik silinir. Kullanıcılar diledikleri an uygulama ayarlarından hesaplarını ve tüm kayıtlarını tek tuşla kalıcı olarak silebilirler.</p>
+
+            <h2>6. İletişim</h2>
+            <p>Sorularınız ve veri talepleriniz için bizimle iletişime geçebilirsiniz: <a href="mailto:dadasa25@mail.com">dadasa25@mail.com</a></p>
         </div>
 
-        <!-- BÖLÜM 4: ALT BİLGİ -->
-        <div class="alt-bilgi">© 2026 YakınYuva Uygulaması</div>
+        <!-- BÖLÜM 4: ALT BİLGİ VE TASARIMCI İMZASI -->
+        <div class="alt-bilgi">© 2026 YakınYuva Uygulaması. Tüm hakları saklıdır. &nbsp;|&nbsp; Tasarımcı ve Geliştirici: <strong>Sertan Alver</strong></div>
     </div>
 </body>
 </html>
