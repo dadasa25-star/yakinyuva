@@ -1,41 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YakınYuva - Gizlilik ve Güvenlik</title>
+    <!-- BÖLÜM 1: SAYFA TASARIMI VE RENK TEMASI (CSS) -->
+    <style>
+        body { font-family: system-ui, sans-serif; background: #f0f7f4; color: #1f2937; margin: 0; padding: 20px; }
+        .kart { max-width: 800px; margin: 0 auto; background: #ffffff; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); overflow: hidden; }
+        .ust-alan { background: linear-gradient(135deg, #0d9488, #0f766e); color: #ffffff; padding: 32px 24px; text-align: center; }
+        .icerik { padding: 28px 24px; line-height: 1.7; }
+        h2 { color: #0f766e; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; margin-top: 24px; font-size: 1.2rem; }
+        .bilgi-kutusu { background: #f8fafc; border-left: 4px solid #0d9488; padding: 12px 16px; border-radius: 6px; margin: 16px 0; }
+        .alt-bilgi { text-align: center; padding: 18px; background: #f8fafc; font-size: 0.9rem; color: #64748b; }
+    </style>
+</head>
+<body>
+    <!-- BÖLÜM 2: ANA KART VE BAŞLIK ALANI -->
+    <div class="kart">
+        <div class="ust-alan">
+            <h1>🛡️ YakınYuva</h1>
+            <p>Gizlilik İlkeleri ve Kullanıcı Aydınlatma Sayfası</p>
+        </div>
 
-YAKINYUVA GİZLİLİK POLİTİKASI VE AYDINLATMA METNİ
+        <!-- BÖLÜM 3: YASAL MADDELER VE VERİ GÜVENLİĞİ -->
+        <div class="icerik">
+            <div class="bilgi-kutusu">
+                <strong>Yürürlük Tarihi:</strong> 17 Aralık 2026 | <strong>Paket:</strong> com.yakinyuva.ailetakip
+            </div>
 
-Son Güncelleme Tarihi: 17 Aralık 2026
-YakınYuva ("Uygulama") olarak kullanıcılarımızın, aile bireylerinin, küçük çocukların ve özel bakıma ihtiyaç duyan (Alzheimer vb.) yakınlarının güvenliğini ve kişisel verilerinin gizliliğini en üst düzeyde korumayı taahhüt ediyoruz. Bu Gizlilik Politikası, Uygulamayı kullandığınızda hangi verilerin toplandığını, nasıl kullanıldığını ve haklarınızı açıklamaktadır.
+            <h2>1. Konum ve Cihaz Bilgileri</h2>
+            <p>Aile bireyleri ve bakıma ihtiyaç duyan yakınların güvenliğini sağlamak amacıyla, uygulama kapalıyken dahi arka planda anlık konum, güvenli alan ihlalleri ve cihaz pil durumu işlenir.</p>
 
-1. Toplanan Veriler ve Kullanım Amaçları
+            <h2>2. Gizlilik ve Veri Paylaşımı</h2>
+            <p>Toplanan konum kayıtları yalnızca onay verdiğiniz aile üyesi veya bakıcı cihazıyla paylaşılır. Verileriniz hiçbir koşulda üçüncü taraflara satılmaz ve şifreli bulut sunucularında korunur.</p>
 
-Uygulamamız, yalnızca güvenlik ve konum takibi hizmetini sunabilmek amacıyla aşağıdaki verileri işler:
-• Konum Verileri (Arka Plan Konumu Dahil): YakınYuva, takip edilen cihazın anlık konumunu belirlemek, güvenli bölge (Geofencing) ihlallerinde bakıcıya/ebeveyne acil durum alarmı göndermek ve geçmiş rota kayıtlarını oluşturmak amacıyla uygulama kapalıyken veya arka planda çalışırken dahi hassas konum verisi (GPS ve ağ tabanlı konum) toplar.
-• Hesap ve Eşleştirme Bilgileri: Bakıcı/ebeveyn ve takip edilen cihaz arasındaki güvenli bağlantıyı kurmak için e-posta adresi, kullanıcı adı ve cihaz eşleştirme kodları saklanır.
-• Cihaz ve Pil Durumu Bilgileri: Takip edilen kişinin cihazının şarjı kritik seviyeye düştüğünde veya internet/GPS bağlantısı koptuğunda bakıcıya uyarı gönderebilmek amacıyla pil yüzdesi ve bağlantı durumu verileri işlenir.
-• Ses ve Acil Durum İşlevleri: Tek tuşla acil durum çağrısı (SOS) ve bas-konuş sesli uyarı özellikleri yalnızca kullanıcı veya bakıcı tarafından manuel olarak tetiklendiğinde çalışır; izinsiz ortam dinlemesi veya gizli ses kaydı kesinlikle yapılmaz.
+            <h2>3. Reklamlar ve Abonelik Paketleri</h2>
+            <p>Ücretsiz sürümde yalnızca bakıcı ekranında Google reklamları gösterilir; takip edilen kişi ekranında reklam bulunmaz. Abonelik planları zorunlu reklamları kaldırır ve gelişmiş koruma araçlarını açar.</p>
 
-2. Verilerin Paylaşımı ve Üçüncü Taraflar
+            <h2>4. Hesap ve Kayıt Silme</h2>
+            <p>Kullanıcılar diledikleri an uygulama ayarlarından hesaplarını ve geçmiş rota verilerini tek tuşla kalıcı olarak silebilirler.</p>
 
-• Aile İçi Paylaşım: Toplanan konum ve cihaz durumu verileri yalnızca kullanıcının onay vererek eşleştirdiği yetkili bakıcı/ebeveyn cihazlarıyla paylaşılır.
-• Veri Satışı Yapılmaz: Kullanıcı ve konum verileri hiçbir koşulda üçüncü taraf veri simsarlarına satılmaz, kiralanmaz veya pazarlama amacıyla paylaşılmaz.
-• Altyapı Sağlayıcıları: Uygulama verileri, endüstri standardı şifreleme yöntemleriyle korunan Google Firebase sunucularında barındırılır.
+            <h2>5. İletişim</h2>
+            <p>Sorularınız ve veri talepleriniz için: <a href="mailto:dadasa25@mail.com">dadasa25@mail.com</a></p>
+        </div>
 
-3. Reklamlar, Çapraz Tanıtım ve Abonelik Hizmetleri
-
-• Üçüncü Taraf Reklamlar (Google AdMob): Uygulamanın ücretsiz (Free) sürümünde, yalnızca bakıcı/ebeveyn kontrol panelinde gösterilmek üzere Google AdMob reklamları yer alabilir. Hasta veya çocuk kullanım modunda hiçbir reklam gösterilmez.
-• Geliştirici Uygulama Tanıtımları: Uygulama arayüzünün alt bölümünde, geliştiriciye ait diğer mobil uygulamaların tanıtım şeridi (çapraz tanıtım) yer alabilir.
-• Abonelikler (Premium ve Süper VIP): Google Play Faturalandırma (Google Play Billing) altyapısı üzerinden sunulan abonelik paketleri; üçüncü taraf zorunlu reklamların kaldırılmasını ve gelişmiş güvenlik özelliklerinin açılmasını sağlar. Ödeme bilgileriniz doğrudan Google Play tarafından işlenir ve tarafımızca saklanmaz.
-
-4. Çocukların ve Özel Bakıma Muhtaç Bireylerin Gizliliği
-
-• YakınYuva, ebeveynlerin küçük çocuklarını ve yasal vasilerin özel bakıma ihtiyaç duyan yakınlarını güvende tutması amacıyla tasarlanmıştır.
-• Çocuklara ait cihazların kurulumu ve konum paylaşımı yalnızca ebeveyn veya yasal vasi onayı ve kontrolü altında gerçekleştirilebilir. Çocuklara yönelik ekranlarda hiçbir reklam gösterilmez ve kişisel veri toplanmaz.
-
-5. Veri Saklama Süresi ve Hesap Silme Hakkı
-
-• Geçmiş rota kayıtları, kullanıcının sahip olduğu abonelik paketine göre (24 saat, 7 gün veya 30 gün) sunucularımızda tutulur ve süre dolduğunda otomatik olarak silinir.
-• Veri ve Hesap Silme: Kullanıcılar, diledikleri zaman uygulama içerisindeki "Ayarlar > Hesabımı ve Tüm Verilerimi Kalıcı Olarak Sil" seçeneğini kullanarak veya aşağıdaki iletişim adresinden talep oluşturarak hesaplarını ve tüm geçmiş konum kayıtlarını kalıcı olarak silebilirler.
-
-6. İletişim
-
-Gizlilik politikamız veya kişisel verilerinizle ilgili her türlü soru ve talebiniz için bizimle iletişime geçebilirsiniz:
-• Uygulama Adı: YakınYuva
-• E-posta: [dadasa25@mail.com]
+        <!-- BÖLÜM 4: ALT BİLGİ -->
+        <div class="alt-bilgi">© 2026 YakınYuva Uygulaması</div>
+    </div>
+</body>
+</html>
